@@ -1,0 +1,9 @@
+# Gradle files
+.gradle/
+build/
+
+# IDE files
+.idea/
+
+# Local properties
+local.properties
